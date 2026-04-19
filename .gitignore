@@ -1,0 +1,11 @@
+Library/
+Logs/
+Temp/
+obj/
+Build_iOS/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+*.csproj
+*.sln
+.DS_Store

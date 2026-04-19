@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f3b71a771f04aef8057fae3964fd78, type: 3}
+  m_Name: charilibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5035830124701759877
+  m_GuidHigh: 15517887844105586077
+  m_ReferenceObjects:
+  - m_GuidLow: 5028632319322378664
+    m_GuidHigh: 1245658801025920908
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 211bbcbddb93845db999f809dc3d0ca1, type: 3}
+  - m_GuidLow: 5625326668935222910
+    m_GuidHigh: 13184668847161703830
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 88d4961c40695462288ffbd4234859a5, type: 3}
